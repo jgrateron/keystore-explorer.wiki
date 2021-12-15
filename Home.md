@@ -1,4 +1,4 @@
-* KeyStore Explorer - Certificados autofirmados
+* [KeyStore Explorer - Certificados autofirmados](https://github.com/jgrateron/keystore-explorer/wiki/KS-Certificados-autofirmados)
 * KeyStore Explorer - Infraestructura PKI
 * KeyStore Explorer - Crear certificado ssl/tls localhost
 * KeyStore Explorer - Autenticacion página web con certificados 
